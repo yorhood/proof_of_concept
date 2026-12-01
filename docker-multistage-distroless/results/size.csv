@@ -1,0 +1,5 @@
+variant,disk_bytes,compressed_bytes,layers
+standard,323953017,322083339,10
+multistage,6148196,6138140,2
+distroless,3237344,3228319,13
+scratch,2642208,2639706,2

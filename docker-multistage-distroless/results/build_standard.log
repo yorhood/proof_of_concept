@@ -1,0 +1,83 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.standard
+#1 transferring dockerfile: 481B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/golang:1.23
+#2 DONE 0.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 50B 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 86B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0
+#5 resolve docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0 0.0s done
+#5 sha256:d5791340ef181f05ef1e99760e4be81cb2008d99b2bc1e56b2faa9b6295d0ac3 63.96MB / 74.07MB 0.2s
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 60.82MB / 92.38MB 0.2s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 29.36MB / 48.49MB 0.2s
+#5 sha256:d5791340ef181f05ef1e99760e4be81cb2008d99b2bc1e56b2faa9b6295d0ac3 68.16MB / 74.07MB 4.8s
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 65.01MB / 92.38MB 5.3s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 31.46MB / 48.49MB 5.3s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 34.60MB / 48.49MB 9.0s
+#5 sha256:d5791340ef181f05ef1e99760e4be81cb2008d99b2bc1e56b2faa9b6295d0ac3 72.35MB / 74.07MB 9.9s
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 69.21MB / 92.38MB 10.4s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 35.65MB / 48.49MB 14.1s
+#5 sha256:d5791340ef181f05ef1e99760e4be81cb2008d99b2bc1e56b2faa9b6295d0ac3 74.07MB / 74.07MB 14.6s done
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 71.30MB / 92.38MB 15.5s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 38.80MB / 48.49MB 17.4s
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 75.50MB / 92.38MB 20.6s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 41.94MB / 48.49MB 21.2s
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 80.74MB / 92.38MB 24.6s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 45.09MB / 48.49MB 24.5s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 48.23MB / 48.49MB 27.6s
+#5 sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 48.49MB / 48.49MB 27.9s done
+#5 extracting sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 85.98MB / 92.38MB 29.0s
+#5 extracting sha256:f014853ae2033c0e173500a9c5027c3ecffe2ffacbd09b789ac2f2dc63ddaa63 1.0s done
+#5 extracting sha256:6d6401b7636bba3fe2d916b154ba44abe2081a737e117b2c736167ca6ea42334
+#5 extracting sha256:6d6401b7636bba3fe2d916b154ba44abe2081a737e117b2c736167ca6ea42334 0.4s done
+#5 extracting sha256:cffef7dc6f99e0837fd18f5ab2b363aff8d1c12ed377199f6d6478f80b458c05
+#5 extracting sha256:cffef7dc6f99e0837fd18f5ab2b363aff8d1c12ed377199f6d6478f80b458c05 1.4s done
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 91.23MB / 92.38MB 31.4s
+#5 sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 92.38MB / 92.38MB 32.0s done
+#5 extracting sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877
+#5 extracting sha256:d64c83132511ab5226f18a66abc03228a24fffcaf1ab1b4e9c9cdb64d16ad877 1.4s done
+#5 DONE 33.6s
+
+#5 [1/4] FROM docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0
+#5 extracting sha256:d5791340ef181f05ef1e99760e4be81cb2008d99b2bc1e56b2faa9b6295d0ac3
+#5 extracting sha256:d5791340ef181f05ef1e99760e4be81cb2008d99b2bc1e56b2faa9b6295d0ac3 2.3s done
+#5 DONE 35.9s
+
+#5 [1/4] FROM docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0
+#5 extracting sha256:01b3c4a0d5c8f9abfa7395525fc8c3e2d9b8d3fec47edaf0d9c58f6253797d34 0.0s done
+#5 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 0.0s done
+#5 DONE 35.9s
+
+#6 [2/4] WORKDIR /src
+#6 DONE 0.4s
+
+#7 [3/4] COPY . .
+#7 DONE 0.1s
+
+#8 [4/4] RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /server .
+#8 DONE 6.8s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 5.1s done
+#9 exporting manifest sha256:b64a0f12f3fb2924a6c65b517df354503c9d377028f481aa193c72a4d433e70f 0.0s done
+#9 exporting config sha256:a2201a9d3e242930dea4bb710a17c3c8cdb57eac085092169b4891419b3b5714 0.1s done
+#9 exporting attestation manifest sha256:795bf8dc4928136895329413b67b22b546fd87126f594d166dde4d51f96b9930
+#9 exporting attestation manifest sha256:795bf8dc4928136895329413b67b22b546fd87126f594d166dde4d51f96b9930 0.1s done
+#9 exporting manifest list sha256:ad47e54553ce44a9a920914bd92e5d2e4869badd59291fadac3a8280e49ae5e0
+#9 exporting manifest list sha256:ad47e54553ce44a9a920914bd92e5d2e4869badd59291fadac3a8280e49ae5e0 0.0s done
+#9 naming to docker.io/library/poc-app:standard 0.0s done
+#9 unpacking to docker.io/library/poc-app:standard
+#9 unpacking to docker.io/library/poc-app:standard 0.5s done
+#9 DONE 6.0s

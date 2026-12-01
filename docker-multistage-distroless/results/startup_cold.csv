@@ -1,0 +1,13 @@
+variant,run,pull_ms,start_ms,total_ms
+standard,1,2690,785,3475
+multistage,1,2650,597,3247
+distroless,1,2616,678,3294
+scratch,1,2574,611,3185
+standard,2,2509,507,3016
+multistage,2,2357,368,2725
+distroless,2,6483,518,7001
+scratch,2,2378,455,2833
+standard,3,2394,535,2929
+multistage,3,2376,430,2806
+distroless,3,3554,457,4011
+scratch,3,2399,435,2834

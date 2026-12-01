@@ -1,0 +1,13 @@
+# 1) STANDARD : tout (toolchain + sources + binaire) dans une seule image.
+#    C'est la "référence" naïve : on build et on exécute dans l'image golang.
+ARG GO_VERSION=1.23
+FROM golang:${GO_VERSION}
+
+WORKDIR /src
+COPY . .
+# Même commande de build dans les 4 variantes => binaire identique,
+# seule la STRATÉGIE D'EMBALLAGE change.
+RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /server .
+
+EXPOSE 8080
+CMD ["/server"]

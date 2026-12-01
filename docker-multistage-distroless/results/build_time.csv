@@ -1,0 +1,5 @@
+variant,build_seconds
+standard,50
+multistage,6
+distroless,15
+scratch,1

@@ -1,0 +1,16 @@
+0B	CMD ["/server"]
+0B	EXPOSE [8080/tcp]
+86.2MB	RUN /bin/sh -c CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /server . # buildkit
+20.5kB	COPY . . # buildkit
+8.19kB	WORKDIR /src
+4.1kB	WORKDIR /go
+16.4kB	RUN /bin/sh -c mkdir -p "$GOPATH/src" "$GOPATH/bin" && chmod -R 1777 "$GOPATH" # buildkit
+281MB	COPY /target/ / # buildkit
+0B	ENV PATH=/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+0B	ENV GOPATH=/go
+0B	ENV GOTOOLCHAIN=local
+0B	ENV GOLANG_VERSION=1.23.12
+267MB	RUN /bin/sh -c set -eux;  apt-get update;  apt-get install -y --no-install-recommends   g++   gcc   libc6-dev   make   pkg-config  ;  rm -rf /var/lib/apt/lists/* # buildkit
+194MB	RUN /bin/sh -c set -eux;  apt-get update;  apt-get install -y --no-install-recommends   git   mercurial   openssh-client   subversion     procps  ;  rm -rf /var/lib/apt/lists/* # buildkit
+52.2MB	RUN /bin/sh -c set -eux;  apt-get update;  apt-get install -y --no-install-recommends   ca-certificates   curl   gnupg   netbase   sq   wget  ;  rm -rf /var/lib/apt/lists/* # buildkit
+133MB	# debian.sh --arch 'amd64' out/ 'bookworm' '@1754870400'

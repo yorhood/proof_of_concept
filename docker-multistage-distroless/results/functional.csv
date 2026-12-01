@@ -1,0 +1,5 @@
+variant,health,uid,tz,outbound
+standard,OK,0,OK,OK
+multistage,OK,0,FAIL,OK
+distroless,OK,65532,OK,OK
+scratch,OK,65534,FAIL,OK

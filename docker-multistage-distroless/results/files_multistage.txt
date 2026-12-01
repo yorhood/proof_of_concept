@@ -1,0 +1,523 @@
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 .dockerenv
+drwxr-xr-x 0/0               0 2026-04-15 16:09 bin/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/arch -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ash -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/base64 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/bbconfig -> /bin/busybox
+-rwxr-xr-x 0/0          808712 2025-11-23 14:32 bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/cat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/chattr -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/chgrp -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/chmod -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/chown -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/cp -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/date -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/dd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/df -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/dmesg -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/dnsdomainname -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/dumpkmap -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/echo -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/egrep -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/false -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/fatattr -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/fdflush -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/fgrep -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/fsync -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/getopt -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/grep -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/gunzip -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/gzip -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/hostname -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ionice -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/iostat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ipcalc -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/kbd_mode -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/kill -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/link -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/linux32 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/linux64 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ln -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/login -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ls -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/lsattr -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/lzop -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/makemime -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/mkdir -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/mknod -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/mktemp -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/more -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/mount -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/mountpoint -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/mpstat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/mv -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/netstat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/nice -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/pidof -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ping -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ping6 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/pipe_progress -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/printenv -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/ps -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/pwd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/reformime -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/rev -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/rm -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/rmdir -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/run-parts -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/sed -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/setpriv -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/setserial -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/sh -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/sleep -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/stat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/stty -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/su -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/sync -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/tar -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/touch -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/true -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/umount -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/uname -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/usleep -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/watch -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 bin/zcat -> /bin/busybox
+drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 dev/console
+drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/pts/
+drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/shm/
+drwxr-xr-x 0/0               0 2026-12-01 11:58 etc/
+-rw-r--r-- 0/0               8 2026-04-15 05:41 etc/alpine-release
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/apk/
+-rw-r--r-- 0/0               7 2026-04-15 16:09 etc/apk/arch
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/apk/keys/
+-rw-r--r-- 0/0             451 2021-10-18 17:54 etc/apk/keys/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 etc/apk/keys/alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 etc/apk/keys/alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 etc/apk/keys/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 etc/apk/keys/alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/apk/protected_paths.d/
+-rw-r--r-- 0/0             103 2026-04-15 16:09 etc/apk/repositories
+-rw-r--r-- 0/0              59 2026-04-15 16:09 etc/apk/world
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/busybox-paths.d/
+-rw-r--r-- 0/0            3989 2025-11-23 14:32 etc/busybox-paths.d/busybox
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/crontabs/
+-rw------- 0/0             283 2024-05-06 07:38 etc/crontabs/root
+-rw-r--r-- 0/0              89 2024-05-06 07:38 etc/fstab
+-rw-r--r-- 0/0             510 2024-05-06 07:38 etc/group
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/hostname
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/hosts
+-rw-r--r-- 0/0             570 2024-05-06 07:38 etc/inittab
+-rw-r--r-- 0/0              54 2026-04-15 05:41 etc/issue
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/logrotate.d/
+-rw-r--r-- 0/0             140 2025-11-23 14:32 etc/logrotate.d/acpid
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/modprobe.d/
+-rw-r--r-- 0/0            1545 2024-05-06 07:38 etc/modprobe.d/aliases.conf
+-rw-r--r-- 0/0            2136 2024-05-06 07:38 etc/modprobe.d/blacklist.conf
+-rw-r--r-- 0/0             122 2024-05-06 07:38 etc/modprobe.d/i386.conf
+-rw-r--r-- 0/0              91 2024-05-06 07:38 etc/modprobe.d/kms.conf
+-rw-r--r-- 0/0              15 2024-05-06 07:38 etc/modules
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/modules-load.d/
+-rw-r--r-- 0/0             284 2024-05-06 07:38 etc/motd
+lrwxrwxrwx 0/0               0 2026-12-01 11:58 etc/mtab -> /proc/mounts
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/network/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/network/if-down.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/network/if-post-down.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/network/if-post-up.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/network/if-pre-down.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/network/if-pre-up.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/network/if-up.d/
+-rwxrwxr-x 0/0             285 2025-11-23 14:32 etc/network/if-up.d/dad
+-rw-r--r-- 0/0             205 2024-05-06 07:38 etc/nsswitch.conf
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/opt/
+-rw-r--r-- 0/0             189 2026-04-15 05:41 etc/os-release
+-rw-r--r-- 0/0             702 2024-05-06 07:38 etc/passwd
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/periodic/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/periodic/15min/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/periodic/daily/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/periodic/hourly/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/periodic/monthly/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/periodic/weekly/
+-rw-r--r-- 0/0             547 2024-05-06 07:38 etc/profile
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/profile.d/
+-rw-r--r-- 0/0              97 2024-05-06 07:38 etc/profile.d/20locale.sh
+-rw-r--r-- 0/0             249 2024-05-06 07:38 etc/profile.d/README
+-rw-r--r-- 0/0             447 2024-05-06 07:38 etc/profile.d/color_prompt.sh.disabled
+-rw-r--r-- 0/0            3144 2024-05-06 07:38 etc/protocols
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/resolv.conf
+drwxr-xr-x 0/0               0 2026-04-15 05:41 etc/secfixes.d/
+-rw-r--r-- 0/0              97 2026-04-15 05:41 etc/secfixes.d/alpine
+-rw-r--r-- 0/0             156 2025-11-23 14:32 etc/securetty
+-rw-r--r-- 0/0           12813 2024-05-06 07:38 etc/services
+-rw-r----- 0/42            260 2026-04-15 16:09 etc/shadow
+-rw-r--r-- 0/0              38 2024-05-06 07:38 etc/shells
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/ssl/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 etc/ssl/cert.pem -> certs/ca-certificates.crt
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/ssl/certs/
+-rw-r--r-- 0/0          217769 2026-04-14 19:24 etc/ssl/certs/ca-certificates.crt
+-rw-r--r-- 0/0             412 2026-04-09 22:19 etc/ssl/ct_log_list.cnf
+-rw-r--r-- 0/0             412 2026-04-09 22:19 etc/ssl/ct_log_list.cnf.dist
+-rw-r--r-- 0/0           12328 2026-04-09 22:19 etc/ssl/openssl.cnf
+-rw-r--r-- 0/0           12328 2026-04-09 22:19 etc/ssl/openssl.cnf.dist
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/ssl/private/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/ssl1.1/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 etc/ssl1.1/cert.pem -> /etc/ssl/cert.pem
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 etc/ssl1.1/certs -> /etc/ssl/certs
+-rw-r--r-- 0/0              53 2024-05-06 07:38 etc/sysctl.conf
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/sysctl.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 etc/udhcpc/
+-rw-r--r-- 0/0             287 2025-11-23 14:32 etc/udhcpc/udhcpc.conf
+drwxr-xr-x 0/0               0 2026-04-15 16:09 home/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 lib/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 lib/apk/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 lib/apk/db/
+-rw-r--r-- 0/0           14206 2026-04-15 16:09 lib/apk/db/installed
+-rw------- 0/0               0 2026-04-15 16:09 lib/apk/db/lock
+-rw-r--r-- 0/0           10240 2026-04-15 16:09 lib/apk/db/scripts.tar
+-rw-r--r-- 0/0              76 2026-04-15 16:09 lib/apk/db/triggers
+drwxr-xr-x 0/0               0 2026-04-15 16:09 lib/apk/exec/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 lib/firmware/
+-rwxr-xr-x 0/0          649832 2026-04-10 15:38 lib/ld-musl-x86_64.so.1
+-rwxr-xr-x 0/0          183992 2024-09-30 14:52 lib/libapk.so.2.14.0
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 lib/libc.musl-x86_64.so.1 -> ld-musl-x86_64.so.1
+-rwxr-xr-x 0/0         4482384 2026-04-09 22:19 lib/libcrypto.so.3
+-rwxr-xr-x 0/0          802520 2026-04-09 22:19 lib/libssl.so.3
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 lib/libz.so.1 -> libz.so.1.3.2
+-rwxr-xr-x 0/0          104304 2026-04-14 15:26 lib/libz.so.1.3.2
+drwxr-xr-x 0/0               0 2026-04-15 16:09 lib/modules-load.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 lib/sysctl.d/
+-rw-r--r-- 0/0            1278 2024-05-06 07:38 lib/sysctl.d/00-alpine.conf
+drwxr-xr-x 0/0               0 2026-04-15 16:09 media/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 media/cdrom/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 media/floppy/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 media/usb/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 mnt/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 opt/
+dr-xr-xr-x 0/0               0 2026-04-15 16:09 proc/
+drwx------ 0/0               0 2026-04-15 16:09 root/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 run/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 sbin/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/acpid -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/adjtimex -> /bin/busybox
+-rwxr-xr-x 0/0           69648 2024-09-30 14:52 sbin/apk
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/arp -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/blkid -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/blockdev -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/depmod -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/fbsplash -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/fdisk -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/findfs -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/fsck -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/fstrim -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/getty -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/halt -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/hwclock -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/ifconfig -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/ifdown -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/ifenslave -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/ifup -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/init -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/inotifyd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/insmod -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/ip -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/ipaddr -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/iplink -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/ipneigh -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/iproute -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/iprule -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/iptunnel -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/klogd -> /bin/busybox
+-rwxr-xr-x 0/0             393 2026-04-10 15:38 sbin/ldconfig
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/loadkmap -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/logread -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/losetup -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/lsmod -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/mdev -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/mkdosfs -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/mkfs.vfat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/mkswap -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/modinfo -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/modprobe -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/nameif -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/nologin -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/pivot_root -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/poweroff -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/raidautorun -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/reboot -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/rmmod -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/route -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/setconsole -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/slattach -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/swapoff -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/swapon -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/switch_root -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/sysctl -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/syslogd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/tunctl -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/udhcpc -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/vconfig -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/watchdog -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 sbin/zcip -> /bin/busybox
+-rwxr-xr-x 0/0         5771416 2026-12-01 11:46 server
+drwxr-xr-x 0/0               0 2026-04-15 16:09 srv/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 sys/
+drwxrwxrwt 0/0               0 2026-04-15 16:09 tmp/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/bin/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/[ -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/[[ -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/awk -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/basename -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/bc -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/beep -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/blkdiscard -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/bunzip2 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/bzcat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/bzip2 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/cal -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/chvt -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/cksum -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/clear -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/cmp -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/comm -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/cpio -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/crontab -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/cryptpw -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/cut -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/dc -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/deallocvt -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/diff -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/dirname -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/dos2unix -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/du -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/eject -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/env -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/expand -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/expr -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/factor -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/fallocate -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/find -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/flock -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/fold -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/free -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/fuser -> /bin/busybox
+-rwxr-xr-x 0/0           35376 2026-04-10 15:38 usr/bin/getconf
+-rwxr-xr-x 0/0           44840 2026-04-10 15:38 usr/bin/getent
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/groups -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/hd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/head -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/hexdump -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/hostid -> /bin/busybox
+-rwxr-xr-x 0/0           24472 2026-04-10 15:38 usr/bin/iconv
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/id -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/install -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/ipcrm -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/ipcs -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/killall -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/last -> /bin/busybox
+-rwxr-xr-x 0/0              52 2026-04-10 15:38 usr/bin/ldd
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/less -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/logger -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/lsof -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/lsusb -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/lzcat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/lzma -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/lzopcat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/md5sum -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/mesg -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/microcom -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/mkfifo -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/mkpasswd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/nc -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/nl -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/nmeter -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/nohup -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/nproc -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/nsenter -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/nslookup -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/od -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/openvt -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/passwd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/paste -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/pgrep -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/pkill -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/pmap -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/printf -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/pscan -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/pstree -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/pwdx -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/readlink -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/realpath -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/renice -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/reset -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/resize -> /bin/busybox
+-rwxr-xr-x 0/0           67576 2023-06-19 12:41 usr/bin/scanelf
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/seq -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/setkeycodes -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/setsid -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/sha1sum -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/sha256sum -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/sha3sum -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/sha512sum -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/showkey -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/shred -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/shuf -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/sort -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/split -> /bin/busybox
+-rwxr-xr-x 0/0           14400 2025-11-23 14:32 usr/bin/ssl_client
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/strings -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/sum -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/tac -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/tail -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/tee -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/test -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/time -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/timeout -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/top -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/tr -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/traceroute -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/traceroute6 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/tree -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/truncate -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/tty -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/ttysize -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/udhcpc6 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unexpand -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/uniq -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unix2dos -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unlink -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unlzma -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unlzop -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unshare -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unxz -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/unzip -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/uptime -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/uudecode -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/uuencode -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/vi -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/vlock -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/volname -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/wc -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/wget -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/which -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/who -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/whoami -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/whois -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/xargs -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/xxd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/xzcat -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/bin/yes -> /bin/busybox
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/lib/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/lib/engines-3/
+-rwxr-xr-x 0/0           18504 2026-04-09 22:19 usr/lib/engines-3/afalg.so
+-rwxr-xr-x 0/0           13864 2026-04-09 22:19 usr/lib/engines-3/capi.so
+-rwxr-xr-x 0/0           47608 2026-04-09 22:19 usr/lib/engines-3/loader_attic.so
+-rwxr-xr-x 0/0           22360 2026-04-09 22:19 usr/lib/engines-3/padlock.so
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/lib/libcrypto.so.3 -> ../../lib/libcrypto.so.3
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/lib/libssl.so.3 -> ../../lib/libssl.so.3
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/lib/modules-load.d/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/lib/ossl-modules/
+-rwxr-xr-x 0/0           96088 2026-04-09 22:19 usr/lib/ossl-modules/legacy.so
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/local/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/local/bin/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/local/lib/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/local/share/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/sbin/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/add-shell -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/addgroup -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/adduser -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/arping -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/brctl -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/chpasswd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/chroot -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/crond -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/delgroup -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/deluser -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/ether-wake -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/fbset -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/killall5 -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/loadfont -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/nanddump -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/nandwrite -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/nbd-client -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/ntpd -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/partprobe -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/rdate -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/rdev -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/readahead -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/remove-shell -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/rfkill -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/sendmail -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/setfont -> /bin/busybox
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/sbin/setlogcons -> /bin/busybox
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/aarch64/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/aarch64/alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/aarch64/alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub
+-rw-r--r-- 0/0             451 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub
+-rw-r--r-- 0/0             800 2021-10-18 17:54 usr/share/apk/keys/alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/armhf/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/armhf/alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/armhf/alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/armv7/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/armv7/alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/armv7/alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/mips64/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/mips64/alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/ppc64le/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/ppc64le/alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/ppc64le/alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/riscv64/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/riscv64/alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/riscv64/alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/s390x/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/s390x/alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/s390x/alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86/alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86/alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86_64/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86_64/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86_64/alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 usr/share/apk/keys/x86_64/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub -> ../alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/man/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/misc/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 usr/share/udhcpc/
+-rwxr-xr-x 0/0            3688 2025-11-23 14:32 usr/share/udhcpc/default.script
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/cache/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/cache/apk/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/cache/misc/
+dr-xr-xr-x 0/0               0 2026-04-15 16:09 var/empty/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/lib/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/lib/misc/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/local/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/lock/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/lock/subsys/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/log/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/mail/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/opt/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 var/run -> /run
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/spool/
+drwxr-xr-x 0/0               0 2026-04-15 16:09 var/spool/cron/
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 var/spool/cron/crontabs -> /etc/crontabs
+lrwxrwxrwx 0/0               0 2026-04-15 16:09 var/spool/mail -> /var/mail
+drwxrwxrwt 0/0               0 2026-04-15 16:09 var/tmp/

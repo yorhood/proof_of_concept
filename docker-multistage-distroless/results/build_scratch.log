@@ -1,0 +1,46 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.scratch
+#1 transferring dockerfile: 726B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/golang:1.23
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 50B 0.0s done
+#3 DONE 0.0s
+
+#4 [build 1/4] FROM docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0
+#4 resolve docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 86B 0.0s done
+#5 DONE 0.0s
+
+#6 [build 2/4] WORKDIR /src
+#6 CACHED
+
+#7 [build 3/4] COPY . .
+#7 CACHED
+
+#8 [build 4/4] RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /server .
+#8 CACHED
+
+#9 [stage-1 1/2] COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
+#9 DONE 0.0s
+
+#10 [stage-1 2/2] COPY --from=build /server /server
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.3s done
+#11 exporting manifest sha256:704afbd380d870a2626922de36d3a09a8c4aa1eeb415cb0152ba31891af0074a 0.0s done
+#11 exporting config sha256:1a23487fc30ab6f88d8614202239f96002383870f290155b8a98b26bda295417 0.0s done
+#11 exporting attestation manifest sha256:635c53e95e5b6f72a6b085d60748e1d8c07deec93cb40a87b2f4a56e9a27ce50 0.0s done
+#11 exporting manifest list sha256:6ed2f325c843b3ed1d17486739a3fe1f8dcf2f3807c31f7bb655b6e0a856b113 0.0s done
+#11 naming to docker.io/library/poc-app:scratch done
+#11 unpacking to docker.io/library/poc-app:scratch 0.1s done
+#11 DONE 0.5s

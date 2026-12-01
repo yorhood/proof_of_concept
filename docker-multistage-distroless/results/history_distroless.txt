@@ -1,0 +1,15 @@
+0B	CMD ["/server"]
+0B	EXPOSE [8080/tcp]
+5.78MB	COPY /server /server # buildkit
+319kB	bazel build //common:cacerts_debian12_amd64_tar
+16.4kB	bazel build //common:os_release_debian12
+12.3kB	bazel build //static:nsswitch
+8.19kB	bazel build //common:tmp
+12.3kB	bazel build //common:group
+16.4kB	bazel build //common:home
+12.3kB	bazel build //common:passwd
+4.1kB	bazel build //common:rootfs
+152kB	bazel build @bookworm//media-types/amd64:data_statusd
+4.24MB	bazel build @bookworm//tzdata/amd64:data_statusd
+86kB	bazel build @bookworm//netbase/amd64:data_statusd
+582kB	bazel build @bookworm//base-files/amd64:data_statusd

@@ -1,0 +1,16 @@
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 .dockerenv
+drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 dev/console
+drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/pts/
+drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/shm/
+drwxr-xr-x 0/0               0 2026-12-01 11:58 etc/
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/hostname
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/hosts
+lrwxrwxrwx 0/0               0 2026-12-01 11:58 etc/mtab -> /proc/mounts
+-rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/resolv.conf
+drwxr-xr-x 0/0               0 2026-12-01 11:47 etc/ssl/
+drwxr-xr-x 0/0               0 2026-12-01 11:47 etc/ssl/certs/
+-rw-r--r-- 0/0          216591 2025-08-12 21:20 etc/ssl/certs/ca-certificates.crt
+drwxr-xr-x 0/0               0 2026-12-01 11:58 proc/
+-rwxr-xr-x 0/0         5771416 2026-12-01 11:46 server
+drwxr-xr-x 0/0               0 2026-12-01 11:58 sys/

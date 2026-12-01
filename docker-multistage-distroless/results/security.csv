@@ -1,0 +1,5 @@
+variant,trivy_critical,trivy_high,trivy_medium,trivy_low,trivy_total,grype_total,syft_packages,fs_files,fs_executables,has_shell,has_pkg_manager,has_net_tools,default_user
+standard,47,1646,6222,1963,10440,2085,249,34132,890,yes,yes,yes,root
+multistage,1,27,31,3,62,42,16,523,27,yes,yes,yes,root
+distroless,1,25,31,3,64,36,7,1444,10,no,no,no,65532
+scratch,1,25,31,3,60,36,2,16,6,no,no,no,65534:65534

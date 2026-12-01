@@ -1,0 +1,5 @@
+variant,compressed_registry_bytes
+standard,323949963
+multistage,6146668
+distroless,3233741
+scratch,2640681
