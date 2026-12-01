@@ -30,8 +30,8 @@ L'app expose `/health`, `/whoami` (uid), `/tz` (fuseau `Africa/Lome` → exige t
 ## 2. Arborescence
 
 ```
-poc-distroless/
-├── README.md                    <- ce fichier
+docker-multistage-distroless/
+├── README.md                    
 ├── Makefile                     <- raccourcis (make all, make build, ...)
 ├── app/
 │   ├── main.go                  <- l'application de test (stdlib uniquement)
@@ -53,9 +53,8 @@ poc-distroless/
 │   ├── 06_report.sh             <- agrège les CSV (shell + awk) -> summary.md
 │   ├── 07_functional.sh         <- tests /health /whoami /tz /outbound
 │   └── run_all.sh               <- enchaîne tout
-├── results/                     <- CSV, JSON, logs, summary.md (générés)
-└── docs/
-    └── RESULTATS_ATTENDUS.md    <- hypothèses, ordres de grandeur, grille de lecture
+└── results/                     <- CSV, JSON, logs, summary.md (générés)
+ 
 ```
 
 ## 3. Prérequis (poste Linux de préférence)
@@ -81,7 +80,7 @@ curl -sSfL https://raw.githubusercontent.com/anchore/syft/main/install.sh       
 
 ### Tout d'un coup
 ```bash
-cd poc-distroless
+cd docker-multistage-distroless
 make all            # ≈ 10-15 min (le cold start de l'image standard est le plus long)
 # ou : ./scripts/run_all.sh
 cat results/summary.md
@@ -187,10 +186,4 @@ make clean   # supprime registre, images poc-app et résultats
 - **Images signées / SBOM attaché** : `cosign` + `syft` (hors périmètre du PoC).
 - **Épinglage par digest** (`FROM image@sha256:...`) pour une reproductibilité totale.
 
-## 10. À propos du rapport (`06_report.sh`)
 
-- 100 % **shell + awk POSIX** : aucune dépendance Python, compatible `mawk` (Ubuntu/Debian), `gawk`, `busybox`, awk BSD/macOS.
-- Les graphes sont des **barres ASCII** dans `summary.md`. Pour des courbes « publiables », importe les CSV de
-  `results/` dans un tableur (LibreOffice, Excel) ou dans `gnuplot` : les fichiers `startup_warm.csv`,
-  `startup_cold.csv`, `size.csv` et `security.csv` sont directement exploitables.
-- Percentiles calculés par interpolation linéaire ; les timeouts (`-1`) sont comptés à part et exclus des statistiques.
