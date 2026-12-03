@@ -26,7 +26,8 @@ for v in "${VARIANTS[@]}"; do
   docker export "$cid" | tar -tvf - > "$RESULTS/files_${v}.txt" 2>/dev/null || true
   docker rm "$cid" >/dev/null
   files=$(wc -l < "$RESULTS/files_${v}.txt" | tr -d ' ')
-  execs=$(awk '$1 ~ /^-/ && $1 ~ /x/' "$RESULTS/files_${v}.txt" | wc -l | tr -d ' ')
+  # On exclut les fichiers que Docker injecte lui-même (.dockerenv, etc/hosts, hostname, resolv.conf, mtab)
+  execs=$(awk '$1 ~ /^-/ && $1 ~ /x/ && $NF !~ /(^|\/)\.dockerenv$/ && $NF !~ /^(\.\/)?etc\/(hostname|hosts|resolv\.conf|mtab)$/' "$RESULTS/files_${v}.txt" | wc -l | tr -d ' ')
 
   has() { grep -Eq "$1" "$RESULTS/files_${v}.txt" && echo yes || echo no; }
   sh=$(has '(^| )(usr/)?s?bin/(ba|a|da)?sh( |$)')

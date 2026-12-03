@@ -1,5 +1,5 @@
 variant,build_seconds
-standard,50
-multistage,6
-distroless,15
-scratch,1
+standard,185
+multistage,4
+distroless,3
+scratch,2

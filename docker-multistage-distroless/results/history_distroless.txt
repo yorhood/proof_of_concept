@@ -1,6 +1,6 @@
 0B	CMD ["/server"]
 0B	EXPOSE [8080/tcp]
-5.78MB	COPY /server /server # buildkit
+6.32MB	COPY /server /server # buildkit
 319kB	bazel build //common:cacerts_debian12_amd64_tar
 16.4kB	bazel build //common:os_release_debian12
 12.3kB	bazel build //static:nsswitch

@@ -1,11 +1,11 @@
--rwxr-xr-x 0/0               0 2026-12-01 11:58 .dockerenv
+-rwxr-xr-x 0/0               0 2026-12-01 15:14 .dockerenv
 drwxr-xr-x 0/0               0 2026-07-02 19:05 bin/
 drwxr-xr-x 0/0               0 2026-07-02 19:05 boot/
-drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/
--rwxr-xr-x 0/0               0 2026-12-01 11:58 dev/console
-drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/pts/
-drwxr-xr-x 0/0               0 2026-12-01 11:58 dev/shm/
-drwxr-xr-x 0/0               0 2026-12-01 11:58 etc/
+drwxr-xr-x 0/0               0 2026-12-01 15:14 dev/
+-rwxr-xr-x 0/0               0 2026-12-01 15:14 dev/console
+drwxr-xr-x 0/0               0 2026-12-01 15:14 dev/pts/
+drwxr-xr-x 0/0               0 2026-12-01 15:14 dev/shm/
+drwxr-xr-x 0/0               0 2026-12-01 15:14 etc/
 -rw-r--r-- 0/0               6 2026-07-02 19:03 etc/debian_version
 drwxr-xr-x 0/0               0 2026-07-02 19:05 etc/default/
 drwxr-xr-x 0/0               0 2026-07-02 19:05 etc/dpkg/
@@ -14,18 +14,18 @@ drwxr-xr-x 0/0               0 2026-07-02 19:05 etc/dpkg/origins/
 -rw-r--r-- 0/0            1853 2022-10-17 22:36 etc/ethertypes
 -rw-r--r-- 0/0              64 1970-01-01 00:00 etc/group
 -rw-r--r-- 0/0               9 2006-08-07 17:14 etc/host.conf
--rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/hostname
--rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/hosts
+-rwxr-xr-x 0/0               0 2026-12-01 15:14 etc/hostname
+-rwxr-xr-x 0/0               0 2026-12-01 15:14 etc/hosts
 -rw-r--r-- 0/0              27 2026-07-02 19:05 etc/issue
 -rw-r--r-- 0/0              20 2026-07-02 19:05 etc/issue.net
 -rw-r--r-- 0/0           73816 2023-02-11 13:45 etc/mime.types
-lrwxrwxrwx 0/0               0 2026-12-01 11:58 etc/mtab -> /proc/mounts
+lrwxrwxrwx 0/0               0 2026-12-01 15:14 etc/mtab -> /proc/mounts
 -rw-r--r-- 0/0             497 2017-12-31 12:12 etc/nsswitch.conf
 lrwxrwxrwx 0/0               0 2026-07-02 19:05 etc/os-release -> ../usr/lib/os-release
 -rw-r--r-- 0/0             149 1970-01-01 00:00 etc/passwd
 drwxr-xr-x 0/0               0 2026-07-02 19:05 etc/profile.d/
 -rw-r--r-- 0/0            3144 2022-10-17 22:19 etc/protocols
--rwxr-xr-x 0/0               0 2026-12-01 11:58 etc/resolv.conf
+-rwxr-xr-x 0/0               0 2026-12-01 15:14 etc/resolv.conf
 -rw-r--r-- 0/0             911 2022-10-17 22:24 etc/rpc
 -rw-r--r-- 0/0           12813 2021-03-27 22:32 etc/services
 drwxr-xr-x 0/0               0 2026-07-02 19:05 etc/skel/
@@ -41,7 +41,7 @@ drwxr-xr-x 0/0               0 2026-07-02 19:05 proc/
 drwx------ 0/0               0 1970-01-01 00:00 root/
 drwxr-xr-x 0/0               0 2026-07-02 19:05 run/
 drwxr-xr-x 0/0               0 2026-07-02 19:05 sbin/
--rwxr-xr-x 0/0         5771416 2026-12-01 11:46 server
+-rwxr-xr-x 0/0         6312120 2026-12-01 15:10 server
 drwxr-xr-x 0/0               0 2026-07-02 19:05 sys/
 drwxrwxrwt 0/0               0 1970-01-01 00:00 tmp/
 drwxr-xr-x 0/0               0 1970-01-01 00:00 usr/

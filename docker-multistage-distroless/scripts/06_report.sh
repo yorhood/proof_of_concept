@@ -13,7 +13,7 @@ BARW="${BARW:-40}"
 AWKLIB='
 function human(n,   u,i) {
   split("o Ko Mo Go", u, " "); i = 1
-  while (n >= 1024 && i < 4) { n /= 1024; i++ }
+  while (n >= 1000 && i < 4) { n /= 1000; i++ }
   return (i == 1) ? sprintf("%d o", n) : sprintf("%.1f %s", n, u[i])
 }
 function isort(a, n,   i, j, t) {

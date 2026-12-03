@@ -12,7 +12,6 @@ need trivy  "curl -sfL https://raw.githubusercontent.com/aquasecurity/trivy/main
 need grype  "curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh | sh -s -- -b /usr/local/bin"
 need syft   "curl -sSfL https://raw.githubusercontent.com/anchore/syft/main/install.sh | sh -s -- -b /usr/local/bin"
 need awk "apt install gawk (ou mawk) - tout awk POSIX convient"
-command -v tc >/dev/null 2>&1 || warn "tc absent : le throttling réseau du test cold start sera désactivé (apt install iproute2)"
 
 (( missing == 0 )) || die "Installe les outils manquants puis relance."
 

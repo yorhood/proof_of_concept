@@ -1,1 +1,1 @@
-50mbit
+50 Mbit/s (effectif ≈ 37 Mbit/s)

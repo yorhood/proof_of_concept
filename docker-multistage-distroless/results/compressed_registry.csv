@@ -1,5 +1,5 @@
 variant,compressed_registry_bytes
-standard,323949963
-multistage,6146668
-distroless,3233741
-scratch,2640681
+standard,329053898
+multistage,6345090
+distroless,3432163
+scratch,2844317
