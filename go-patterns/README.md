@@ -16,7 +16,7 @@ Companion repo of the LinkedIn series *Go Patterns*. Every pattern is judged on 
 | 2 | **Functional Options** | Evolvable API without breaking constructors | Avoid piling up options for mandatory fields | ✅ Available  |
 | 3 | **Higher-Order Middleware** | Clean reuse of cross-cutting concerns | Keep execution order clear and readable | ✅ Available |
 | 4 | **Function-as-Interface** | Fast tests without verbose mock structs | Limited to single-method interfaces | ✅ Available |
-| 5 | **Generic Map/Filter** | Declarative, typed transformations | Mind the allocations on very large volumes | 🔜 Coming soon |
+| 5 | **Generic Map/Filter** | Declarative, typed transformations | Mind the allocations on very large volumes | ✅ Available |
 | 6 | **Immutability by copy** | Fewer side effects and data races | CPU/memory cost with large structs | 🔜 Coming soon |
 | 7 | **Pure Core / Imperative Shell** | High testability, architectural clarity | Isolate dependencies well (clock, randomness, I/O) | 🔜 Coming soon |
 
