@@ -1,6 +1,5 @@
 # 07 · Pure Core / Imperative Shell
 
-> Decide in the core. Act in the shell.
 
 ![Pure Core / Imperative Shell diagram](diagram.png)
 
