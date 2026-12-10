@@ -1,22 +1,34 @@
-name: CI
+name: go-patterns CI
 
 on:
   push:
     branches: [main]
+    paths:
+      - "go-patterns/**"
+      - ".github/workflows/go-patterns.yml"
   pull_request:
+    paths:
+      - "go-patterns/**"
+      - ".github/workflows/go-patterns.yml"
+
+# Applies to "run" steps only (not to "uses" steps).
+defaults:
+  run:
+    working-directory: go-patterns
 
 jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        go: ["1.22", "1.23"]
+        go: ["1.22", "stable"]
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-go@v5
         with:
           go-version: ${{ matrix.go }}
+          cache: false # no dependencies, so there is no go.sum to cache
 
       - name: Check formatting
         run: test -z "$(gofmt -l .)"
@@ -28,4 +40,4 @@ jobs:
         run: go test -race ./...
 
       - name: Benchmarks (smoke run)
-        run: go test -run='^$' -bench=. -benchtime=100x ./...
+        run: go test -run='^$' -bench=. -benchtime=1x ./...
