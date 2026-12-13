@@ -1,0 +1,92 @@
+---
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  annotations:
+    controller-gen.kubebuilder.io/version: v0.22.0
+  name: webapps.apps.yorhood.com
+spec:
+  group: apps.yorhood.com
+  names:
+    kind: WebApp
+    listKind: WebAppList
+    plural: webapps
+    singular: webapp
+  scope: Namespaced
+  versions:
+  - name: v1alpha1
+    schema:
+      openAPIV3Schema:
+        description: WebApp is the Schema for the webapps API
+        properties:
+          apiVersion:
+            description: |-
+              APIVersion defines the versioned schema of this representation of an object.
+              Servers should convert recognized schemas to the latest internal value, and
+              may reject unrecognized values.
+              More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources
+            type: string
+          kind:
+            description: |-
+              Kind is a string value representing the REST resource this object represents.
+              Servers may infer this from the endpoint the client submits requests to.
+              Cannot be updated.
+              In CamelCase.
+              More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds
+            type: string
+          metadata:
+            type: object
+          spec:
+            description: spec defines the desired state of WebApp
+            properties:
+              image:
+                description: Image is the container image to run, e.g. "nginx:1.27".
+                minLength: 1
+                type: string
+              port:
+                default: 80
+                description: Port is the container port, also exposed by the Service.
+                format: int32
+                maximum: 65535
+                minimum: 1
+                type: integer
+              replicas:
+                default: 1
+                description: |-
+                  Replicas is the desired number of pods.
+                  It is a pointer on purpose: nil ("not set") and 0 ("scale to zero")
+                  are different intents, and a plain int32 could not tell them apart.
+                  The API server applies the default (1) when the field is omitted.
+                format: int32
+                minimum: 0
+                type: integer
+            required:
+            - image
+            type: object
+          status:
+            description: status defines the observed state of WebApp
+            properties:
+              availableReplicas:
+                default: 1
+                description: |-
+                  conditions represent the current state of the WebApp resource.
+                  Each condition has a unique type and reflects the status of a specific aspect of the resource.
+
+                  Standard condition types include:
+                  - "Available": the resource is fully functional
+                  - "Progressing": the resource is being created or updated
+                  - "Degraded": the resource failed to reach or maintain its desired state
+                format: int32
+                minimum: 0
+                type: integer
+              ready:
+                description: Ready is true when all desired replicas are available.
+                type: boolean
+            type: object
+        required:
+        - spec
+        type: object
+    served: true
+    storage: true
+    subresources:
+      status: {}
