@@ -1,0 +1,111 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: order-service
+  namespace: kafka-system
+  labels: {app: shop}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {component: order-service}
+  template:
+    metadata:
+      labels: {app: shop, component: order-service}
+    spec:
+      containers:
+        - name: app
+          image: python:3.12-slim
+          command: ['sh', '-c', 'pip install --no-cache-dir confluent-kafka==2.6.1 && exec python -u /app/order_service.py']
+          env:
+            - {name: BOOTSTRAP, value: 'kafka-cluster-kafka-bootstrap:9092'}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+          volumeMounts:
+            - {name: code, mountPath: /app}
+      volumes:
+        - name: code
+          configMap: {name: shop-services}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inventory-service
+  namespace: kafka-system
+  labels: {app: shop}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {component: inventory-service}
+  template:
+    metadata:
+      labels: {app: shop, component: inventory-service}
+    spec:
+      containers:
+        - name: app
+          image: python:3.12-slim
+          command: ['sh', '-c', 'pip install --no-cache-dir confluent-kafka==2.6.1 && exec python -u /app/inventory_service.py']
+          env:
+            - {name: BOOTSTRAP, value: 'kafka-cluster-kafka-bootstrap:9092'}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+          volumeMounts:
+            - {name: code, mountPath: /app}
+      volumes:
+        - name: code
+          configMap: {name: shop-services}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payment-service
+  namespace: kafka-system
+  labels: {app: shop}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {component: payment-service}
+  template:
+    metadata:
+      labels: {app: shop, component: payment-service}
+    spec:
+      containers:
+        - name: app
+          image: python:3.12-slim
+          command: ['sh', '-c', 'pip install --no-cache-dir confluent-kafka==2.6.1 && exec python -u /app/payment_service.py']
+          env:
+            - {name: BOOTSTRAP, value: 'kafka-cluster-kafka-bootstrap:9092'}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+          volumeMounts:
+            - {name: code, mountPath: /app}
+      volumes:
+        - name: code
+          configMap: {name: shop-services}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: notification-service
+  namespace: kafka-system
+  labels: {app: shop}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {component: notification-service}
+  template:
+    metadata:
+      labels: {app: shop, component: notification-service}
+    spec:
+      containers:
+        - name: app
+          image: python:3.12-slim
+          command: ['sh', '-c', 'pip install --no-cache-dir confluent-kafka==2.6.1 && exec python -u /app/notification_service.py']
+          env:
+            - {name: BOOTSTRAP, value: 'kafka-cluster-kafka-bootstrap:9092'}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+          volumeMounts:
+            - {name: code, mountPath: /app}
+      volumes:
+        - name: code
+          configMap: {name: shop-services}
